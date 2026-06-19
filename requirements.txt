@@ -1,0 +1,7 @@
+praw
+python-dotenv
+pandas
+anthropic
+notion-client
+resend
+schedule
